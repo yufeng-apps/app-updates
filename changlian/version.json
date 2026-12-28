@@ -1,6 +1,10 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.11",
-  "downloadUrl": "https://github.com/yufeng-apps/app-updates/releases/download/changlian-v1.0.11/1.0.11.apk",
-  "notes": "检查更新已接通：设置里点检查更新，就能看到新版本并下载。"
+  "downloadUrl": "https://github.com/yufeng-apps/app-updates/releases/download/changlian-v1.0.12/1.0.12.apk",
+  "notes": "测速按钮完整显示；测速时检测到其他 VPN 会提醒先关闭。",
+  "versionCode": 13,
+  "versionName": "1.0.12"
 }
+
+
+
+
